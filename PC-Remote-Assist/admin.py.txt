@@ -1,0 +1,117 @@
+
+import customtkinter as ctk
+from tkinter import messagebox
+
+ctk.set_appearance_mode("dark")
+ctk.set_default_color_theme("blue")
+
+
+class RemoteAssist(ctk.CTk):
+
+    def __init__(self):
+        super().__init__()
+
+        self.title("PC Remote Assist - ADMIN")
+        self.geometry("850x600")
+        self.resizable(False, False)
+
+        self.connected = False
+
+        # Titre
+        self.title_label = ctk.CTkLabel(
+            self,
+            text="PC REMOTE ASSIST",
+            font=("Arial", 28, "bold")
+        )
+        self.title_label.pack(pady=25)
+
+        # Statut
+        self.status = ctk.CTkLabel(
+            self,
+            text="● Déconnecté",
+            text_color="red",
+            font=("Arial", 16)
+        )
+        self.status.pack(pady=10)
+
+        # Code de connexion
+        self.code_input = ctk.CTkEntry(
+            self,
+            placeholder_text="Code temporaire du client",
+            width=300,
+            height=40
+        )
+        self.code_input.pack(pady=15)
+
+        # Bouton connexion
+        self.connect_button = ctk.CTkButton(
+            self,
+            text="Demander une connexion",
+            command=self.connect,
+            width=250,
+            height=45
+        )
+        self.connect_button.pack(pady=10)
+
+        # Zone d'informations
+        self.info = ctk.CTkTextbox(
+            self,
+            width=650,
+            height=250
+        )
+        self.info.pack(pady=20)
+
+        self.info.insert(
+            "end",
+            "Bienvenue sur PC Remote Assist.\n"
+            "En attente d'une demande d'assistance.\n"
+        )
+
+        # Bouton déconnexion
+        self.disconnect_button = ctk.CTkButton(
+            self,
+            text="Terminer la session",
+            command=self.disconnect,
+            fg_color="#B22222",
+            hover_color="#8B0000",
+            width=250,
+            height=45
+        )
+        self.disconnect_button.pack(pady=10)
+
+    def connect(self):
+        code = self.code_input.get().strip()
+
+        if not code:
+            messagebox.showwarning(
+                "Attention",
+                "Entre un code de connexion."
+            )
+            return
+
+        self.info.insert(
+            "end",
+            f"\nDemande de connexion pour le code : {code}\n"
+        )
+
+        messagebox.showinfo(
+            "Demande créée",
+            "Interface prête. Le serveur sécurisé reste à configurer."
+        )
+
+    def disconnect(self):
+        self.connected = False
+        self.status.configure(
+            text="● Déconnecté",
+            text_color="red"
+        )
+
+        self.info.insert(
+            "end",
+            "\nSession terminée.\n"
+        )
+
+
+if __name__ == "__main__":
+    app = RemoteAssist()
+    app.mainloop()

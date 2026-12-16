@@ -1,0 +1,1338 @@
+PC REMOTE ASSIST - RAPPORT
+2026-12-16 22:22:10.921502
+
+PID : 0
+Nom : System Idle Process
+Utilisateur : NT AUTHORITY\SYSTEM
+Mémoire : 0.01 MB
+--------------------------
+PID : 4
+Nom : System
+Utilisateur : NT AUTHORITY\SYSTEM
+Mémoire : 13.63 MB
+--------------------------
+PID : 236
+Nom : 
+Utilisateur : None
+Mémoire : 107.68 MB
+--------------------------
+PID : 280
+Nom : Registry
+Utilisateur : None
+Mémoire : 63.93 MB
+--------------------------
+PID : 616
+Nom : Deezer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 62.92 MB
+--------------------------
+PID : 628
+Nom : SearchHost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 127.18 MB
+--------------------------
+PID : 636
+Nom : DefenderSessionHelper.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 5.77 MB
+--------------------------
+PID : 876
+Nom : RuntimeBroker.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 13.62 MB
+--------------------------
+PID : 892
+Nom : smss.exe
+Utilisateur : None
+Mémoire : 1.43 MB
+--------------------------
+PID : 924
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 12.77 MB
+--------------------------
+PID : 1040
+Nom : svchost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 41.42 MB
+--------------------------
+PID : 1076
+Nom : nvcontainer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 97.29 MB
+--------------------------
+PID : 1080
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 16.28 MB
+--------------------------
+PID : 1132
+Nom : csrss.exe
+Utilisateur : None
+Mémoire : 6.58 MB
+--------------------------
+PID : 1136
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 15.34 MB
+--------------------------
+PID : 1272
+Nom : explorer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 378.03 MB
+--------------------------
+PID : 1276
+Nom : wininit.exe
+Utilisateur : None
+Mémoire : 9.72 MB
+--------------------------
+PID : 1384
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 65.73 MB
+--------------------------
+PID : 1428
+Nom : services.exe
+Utilisateur : None
+Mémoire : 18.39 MB
+--------------------------
+PID : 1460
+Nom : LsaIso.exe
+Utilisateur : None
+Mémoire : 3.76 MB
+--------------------------
+PID : 1480
+Nom : lsass.exe
+Utilisateur : None
+Mémoire : 32.04 MB
+--------------------------
+PID : 1492
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 7.27 MB
+--------------------------
+PID : 1568
+Nom : NGenuity2Helper.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 71.49 MB
+--------------------------
+PID : 1592
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 10.67 MB
+--------------------------
+PID : 1600
+Nom : Discord.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 347.65 MB
+--------------------------
+PID : 1604
+Nom : Discord.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 410.88 MB
+--------------------------
+PID : 1620
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 39.67 MB
+--------------------------
+PID : 1652
+Nom : fontdrvhost.exe
+Utilisateur : None
+Mémoire : 6.59 MB
+--------------------------
+PID : 1744
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 19.55 MB
+--------------------------
+PID : 1796
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 11.29 MB
+--------------------------
+PID : 1824
+Nom : svchost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 7.29 MB
+--------------------------
+PID : 1952
+Nom : Deezer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 28.8 MB
+--------------------------
+PID : 1956
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 6.58 MB
+--------------------------
+PID : 2072
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 13.4 MB
+--------------------------
+PID : 2100
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 8.09 MB
+--------------------------
+PID : 2184
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 20.03 MB
+--------------------------
+PID : 2220
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 20.23 MB
+--------------------------
+PID : 2232
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 13.57 MB
+--------------------------
+PID : 2244
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 100.05 MB
+--------------------------
+PID : 2284
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 7.69 MB
+--------------------------
+PID : 2332
+Nom : DiscordSystemHelper.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 14.43 MB
+--------------------------
+PID : 2340
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 68.76 MB
+--------------------------
+PID : 2416
+Nom : NVDisplay.Container.exe
+Utilisateur : None
+Mémoire : 38.8 MB
+--------------------------
+PID : 2536
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 12.41 MB
+--------------------------
+PID : 2572
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 12.26 MB
+--------------------------
+PID : 2600
+Nom : WUDFHost.exe
+Utilisateur : None
+Mémoire : 8.02 MB
+--------------------------
+PID : 2672
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 18.64 MB
+--------------------------
+PID : 2760
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 10.25 MB
+--------------------------
+PID : 2768
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 18.52 MB
+--------------------------
+PID : 2776
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 7.43 MB
+--------------------------
+PID : 2792
+Nom : RuntimeBroker.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 28.09 MB
+--------------------------
+PID : 2844
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 120.12 MB
+--------------------------
+PID : 2900
+Nom : MemCompression
+Utilisateur : None
+Mémoire : 1005.58 MB
+--------------------------
+PID : 2936
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 10.5 MB
+--------------------------
+PID : 2976
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 11.24 MB
+--------------------------
+PID : 2992
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 11.34 MB
+--------------------------
+PID : 3088
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 20.55 MB
+--------------------------
+PID : 3096
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 197.18 MB
+--------------------------
+PID : 3132
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 10.47 MB
+--------------------------
+PID : 3192
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 10.16 MB
+--------------------------
+PID : 3200
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 11.84 MB
+--------------------------
+PID : 3324
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 9.68 MB
+--------------------------
+PID : 3332
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 25.23 MB
+--------------------------
+PID : 3376
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 66.34 MB
+--------------------------
+PID : 3404
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 98.11 MB
+--------------------------
+PID : 3428
+Nom : SearchFilterHost.exe
+Utilisateur : None
+Mémoire : 10.45 MB
+--------------------------
+PID : 3444
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 55.94 MB
+--------------------------
+PID : 3460
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 12.86 MB
+--------------------------
+PID : 3484
+Nom : DefenderAiPlatformHost.exe
+Utilisateur : None
+Mémoire : 6.48 MB
+--------------------------
+PID : 3564
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 22.39 MB
+--------------------------
+PID : 3592
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 17.41 MB
+--------------------------
+PID : 3640
+Nom : spoolsv.exe
+Utilisateur : None
+Mémoire : 27.31 MB
+--------------------------
+PID : 3668
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 19.05 MB
+--------------------------
+PID : 3728
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 9.78 MB
+--------------------------
+PID : 3844
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 44.15 MB
+--------------------------
+PID : 3912
+Nom : SearchFilterHost.exe
+Utilisateur : None
+Mémoire : 12.53 MB
+--------------------------
+PID : 3920
+Nom : dwm.exe
+Utilisateur : None
+Mémoire : 110.81 MB
+--------------------------
+PID : 3960
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 8.66 MB
+--------------------------
+PID : 3992
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 8.7 MB
+--------------------------
+PID : 4004
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 62.19 MB
+--------------------------
+PID : 4012
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 9.48 MB
+--------------------------
+PID : 4020
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 33.26 MB
+--------------------------
+PID : 4028
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 13.86 MB
+--------------------------
+PID : 4036
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 6.78 MB
+--------------------------
+PID : 4044
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 21.26 MB
+--------------------------
+PID : 4056
+Nom : GameInputRedistService.exe
+Utilisateur : None
+Mémoire : 14.6 MB
+--------------------------
+PID : 4064
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 24.94 MB
+--------------------------
+PID : 4100
+Nom : nvcontainer.exe
+Utilisateur : None
+Mémoire : 34.76 MB
+--------------------------
+PID : 4112
+Nom : jhi_service.exe
+Utilisateur : None
+Mémoire : 7.83 MB
+--------------------------
+PID : 4156
+Nom : RTUWPSrvcMain.exe
+Utilisateur : None
+Mémoire : 9.2 MB
+--------------------------
+PID : 4168
+Nom : XboxService.exe
+Utilisateur : None
+Mémoire : 10.86 MB
+--------------------------
+PID : 4208
+Nom : NVIDIA Overlay.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 51.07 MB
+--------------------------
+PID : 4264
+Nom : WMIRegistrationService.exe
+Utilisateur : None
+Mémoire : 15.43 MB
+--------------------------
+PID : 4276
+Nom : RobloxPlayerBeta.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 4119.56 MB
+--------------------------
+PID : 4288
+Nom : Deezer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 77.95 MB
+--------------------------
+PID : 4364
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 23.36 MB
+--------------------------
+PID : 4464
+Nom : LMS.exe
+Utilisateur : None
+Mémoire : 11.08 MB
+--------------------------
+PID : 4724
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 11.5 MB
+--------------------------
+PID : 4984
+Nom : WUDFHost.exe
+Utilisateur : None
+Mémoire : 7.33 MB
+--------------------------
+PID : 5044
+Nom : Deezer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 93.39 MB
+--------------------------
+PID : 5076
+Nom : python3.13.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 28.16 MB
+--------------------------
+PID : 5196
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 9.22 MB
+--------------------------
+PID : 5532
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 28.13 MB
+--------------------------
+PID : 5588
+Nom : AggregatorHost.exe
+Utilisateur : None
+Mémoire : 11.96 MB
+--------------------------
+PID : 5680
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 82.17 MB
+--------------------------
+PID : 5696
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 18.02 MB
+--------------------------
+PID : 5828
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 24.71 MB
+--------------------------
+PID : 5908
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 26.52 MB
+--------------------------
+PID : 5984
+Nom : WmiPrvSE.exe
+Utilisateur : None
+Mémoire : 15.54 MB
+--------------------------
+PID : 6044
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 79.01 MB
+--------------------------
+PID : 6136
+Nom : fontdrvhost.exe
+Utilisateur : None
+Mémoire : 8.8 MB
+--------------------------
+PID : 6172
+Nom : ApplicationFrameHost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 34.21 MB
+--------------------------
+PID : 6476
+Nom : UserOOBEBroker.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 10.86 MB
+--------------------------
+PID : 6520
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 54.82 MB
+--------------------------
+PID : 6544
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 83.46 MB
+--------------------------
+PID : 6688
+Nom : SearchIndexer.exe
+Utilisateur : None
+Mémoire : 54.09 MB
+--------------------------
+PID : 6848
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 11.39 MB
+--------------------------
+PID : 6956
+Nom : Deezer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 92.21 MB
+--------------------------
+PID : 7072
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 15.05 MB
+--------------------------
+PID : 7224
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 15.4 MB
+--------------------------
+PID : 7428
+Nom : winlogon.exe
+Utilisateur : None
+Mémoire : 14.57 MB
+--------------------------
+PID : 7612
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 5.41 MB
+--------------------------
+PID : 7692
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 16.83 MB
+--------------------------
+PID : 7732
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 22.11 MB
+--------------------------
+PID : 7944
+Nom : svchost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 32.33 MB
+--------------------------
+PID : 8056
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 51.26 MB
+--------------------------
+PID : 8088
+Nom : ShellExperienceHost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 120.68 MB
+--------------------------
+PID : 8128
+Nom : NVDisplay.Container.exe
+Utilisateur : None
+Mémoire : 43.19 MB
+--------------------------
+PID : 8504
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 119.93 MB
+--------------------------
+PID : 8608
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 15.7 MB
+--------------------------
+PID : 8676
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 24.66 MB
+--------------------------
+PID : 8684
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 95.91 MB
+--------------------------
+PID : 8820
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 55.99 MB
+--------------------------
+PID : 8928
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 204.96 MB
+--------------------------
+PID : 8956
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 30.96 MB
+--------------------------
+PID : 9032
+Nom : SearchFilterHost.exe
+Utilisateur : None
+Mémoire : 12.25 MB
+--------------------------
+PID : 9240
+Nom : OneDrive.Sync.Service.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 18.06 MB
+--------------------------
+PID : 9428
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 45.16 MB
+--------------------------
+PID : 9544
+Nom : taskhostw.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 19.09 MB
+--------------------------
+PID : 9788
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 21.54 MB
+--------------------------
+PID : 9892
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 32.74 MB
+--------------------------
+PID : 10268
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 28.88 MB
+--------------------------
+PID : 10380
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 62.2 MB
+--------------------------
+PID : 10752
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 21.39 MB
+--------------------------
+PID : 10928
+Nom : audiodg.exe
+Utilisateur : None
+Mémoire : 24.75 MB
+--------------------------
+PID : 10960
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 56.78 MB
+--------------------------
+PID : 11108
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 78.01 MB
+--------------------------
+PID : 11200
+Nom : NVIDIA Overlay.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 21.81 MB
+--------------------------
+PID : 11332
+Nom : NVIDIA Overlay.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 68.8 MB
+--------------------------
+PID : 11512
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 44.44 MB
+--------------------------
+PID : 11524
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 67.07 MB
+--------------------------
+PID : 11624
+Nom : sihost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 59.88 MB
+--------------------------
+PID : 11776
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 20.43 MB
+--------------------------
+PID : 11840
+Nom : XboxPcAppFT.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 46.76 MB
+--------------------------
+PID : 11948
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 15.2 MB
+--------------------------
+PID : 12096
+Nom : CrossDeviceService.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 131.93 MB
+--------------------------
+PID : 12132
+Nom : NVIDIA Overlay.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 219.77 MB
+--------------------------
+PID : 12236
+Nom : csrss.exe
+Utilisateur : None
+Mémoire : 8.38 MB
+--------------------------
+PID : 12352
+Nom : StartMenuExperienceHost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 137.96 MB
+--------------------------
+PID : 12416
+Nom : SearchFilterHost.exe
+Utilisateur : None
+Mémoire : 12.62 MB
+--------------------------
+PID : 12520
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 20.51 MB
+--------------------------
+PID : 12572
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 95.46 MB
+--------------------------
+PID : 12688
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 77.95 MB
+--------------------------
+PID : 13040
+Nom : nvcontainer.exe
+Utilisateur : None
+Mémoire : 37.69 MB
+--------------------------
+PID : 13096
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 196.19 MB
+--------------------------
+PID : 13352
+Nom : Deezer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 82.75 MB
+--------------------------
+PID : 13380
+Nom : RuntimeBroker.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 21.75 MB
+--------------------------
+PID : 13392
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 15.37 MB
+--------------------------
+PID : 13620
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 59.26 MB
+--------------------------
+PID : 13744
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 22.77 MB
+--------------------------
+PID : 14044
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 77.16 MB
+--------------------------
+PID : 14084
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 62.54 MB
+--------------------------
+PID : 14272
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 10.19 MB
+--------------------------
+PID : 14328
+Nom : RuntimeBroker.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 62.79 MB
+--------------------------
+PID : 14360
+Nom : NVIDIA Overlay.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 35.0 MB
+--------------------------
+PID : 14432
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 12.89 MB
+--------------------------
+PID : 14480
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 12.3 MB
+--------------------------
+PID : 14520
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 92.75 MB
+--------------------------
+PID : 14644
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 29.0 MB
+--------------------------
+PID : 15448
+Nom : RuntimeBroker.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 20.94 MB
+--------------------------
+PID : 15456
+Nom : SearchFilterHost.exe
+Utilisateur : None
+Mémoire : 10.34 MB
+--------------------------
+PID : 15480
+Nom : SpotifyXboxGamebarWebView.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 81.01 MB
+--------------------------
+PID : 15512
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 26.17 MB
+--------------------------
+PID : 15540
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 10.15 MB
+--------------------------
+PID : 15544
+Nom : SecurityHealthSystray.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 12.9 MB
+--------------------------
+PID : 15724
+Nom : Deezer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 49.0 MB
+--------------------------
+PID : 15728
+Nom : svchost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 18.5 MB
+--------------------------
+PID : 15884
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 26.0 MB
+--------------------------
+PID : 16016
+Nom : TextInputHost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 131.57 MB
+--------------------------
+PID : 16180
+Nom : opera_crashreporter.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 10.32 MB
+--------------------------
+PID : 16228
+Nom : PhoneExperienceHost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 114.75 MB
+--------------------------
+PID : 16308
+Nom : Deezer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 74.92 MB
+--------------------------
+PID : 16468
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 136.44 MB
+--------------------------
+PID : 16528
+Nom : OpenConsole.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 14.62 MB
+--------------------------
+PID : 16604
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 15.83 MB
+--------------------------
+PID : 16668
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 116.5 MB
+--------------------------
+PID : 16796
+Nom : gamingservices.exe
+Utilisateur : None
+Mémoire : 47.8 MB
+--------------------------
+PID : 16940
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 76.62 MB
+--------------------------
+PID : 17040
+Nom : WidgetService.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 27.49 MB
+--------------------------
+PID : 17064
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 23.04 MB
+--------------------------
+PID : 17132
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 65.91 MB
+--------------------------
+PID : 17340
+Nom : MidiSrv.exe
+Utilisateur : None
+Mémoire : 29.3 MB
+--------------------------
+PID : 17388
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 10.02 MB
+--------------------------
+PID : 17420
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 24.28 MB
+--------------------------
+PID : 17620
+Nom : ctfmon.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 69.7 MB
+--------------------------
+PID : 17732
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 8.87 MB
+--------------------------
+PID : 17976
+Nom : MsMpEng.exe
+Utilisateur : None
+Mémoire : 357.99 MB
+--------------------------
+PID : 18192
+Nom : RuntimeBroker.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 13.26 MB
+--------------------------
+PID : 18252
+Nom : SecurityHealthService.exe
+Utilisateur : None
+Mémoire : 23.9 MB
+--------------------------
+PID : 18720
+Nom : Discord.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 233.84 MB
+--------------------------
+PID : 19008
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 16.53 MB
+--------------------------
+PID : 19096
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 246.7 MB
+--------------------------
+PID : 19132
+Nom : crashpad_handler.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 7.98 MB
+--------------------------
+PID : 19392
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 228.88 MB
+--------------------------
+PID : 19480
+Nom : GameBarPresenceWriter.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 23.4 MB
+--------------------------
+PID : 19596
+Nom : RuntimeBroker.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 29.05 MB
+--------------------------
+PID : 20176
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 11.83 MB
+--------------------------
+PID : 20312
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 22.82 MB
+--------------------------
+PID : 20516
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 9.68 MB
+--------------------------
+PID : 20556
+Nom : SearchFilterHost.exe
+Utilisateur : None
+Mémoire : 11.73 MB
+--------------------------
+PID : 20664
+Nom : DiscordSystemHelper.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 12.98 MB
+--------------------------
+PID : 20740
+Nom : svchost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 19.39 MB
+--------------------------
+PID : 20776
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 116.85 MB
+--------------------------
+PID : 20840
+Nom : Discord.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 1217.64 MB
+--------------------------
+PID : 20876
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 33.02 MB
+--------------------------
+PID : 21144
+Nom : powershell.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 88.45 MB
+--------------------------
+PID : 21308
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 48.37 MB
+--------------------------
+PID : 21476
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 268.01 MB
+--------------------------
+PID : 21588
+Nom : Discord.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 250.27 MB
+--------------------------
+PID : 21692
+Nom : WidgetBoard.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 94.47 MB
+--------------------------
+PID : 21864
+Nom : ShellHost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 53.46 MB
+--------------------------
+PID : 21920
+Nom : MpDefenderCoreService.exe
+Utilisateur : None
+Mémoire : 23.92 MB
+--------------------------
+PID : 21928
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 19.83 MB
+--------------------------
+PID : 21944
+Nom : conhost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 9.96 MB
+--------------------------
+PID : 22116
+Nom : NisSrv.exe
+Utilisateur : None
+Mémoire : 13.59 MB
+--------------------------
+PID : 22140
+Nom : msedgewebview2.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 66.43 MB
+--------------------------
+PID : 22212
+Nom : gamingservicesnet.exe
+Utilisateur : None
+Mémoire : 12.57 MB
+--------------------------
+PID : 22356
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 71.33 MB
+--------------------------
+PID : 22552
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 97.32 MB
+--------------------------
+PID : 22604
+Nom : nvcontainer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 18.79 MB
+--------------------------
+PID : 22624
+Nom : svchost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 35.21 MB
+--------------------------
+PID : 22632
+Nom : nvsphelper64.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 16.3 MB
+--------------------------
+PID : 23092
+Nom : Deezer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 285.21 MB
+--------------------------
+PID : 23280
+Nom : RobloxCrashHandler.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 14.26 MB
+--------------------------
+PID : 23332
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 158.86 MB
+--------------------------
+PID : 23356
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 26.34 MB
+--------------------------
+PID : 23396
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 56.27 MB
+--------------------------
+PID : 23428
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 61.89 MB
+--------------------------
+PID : 23548
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 186.01 MB
+--------------------------
+PID : 23588
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 67.66 MB
+--------------------------
+PID : 23676
+Nom : discord_clips.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 375.49 MB
+--------------------------
+PID : 23856
+Nom : Discord.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 239.0 MB
+--------------------------
+PID : 23924
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 84.94 MB
+--------------------------
+PID : 24068
+Nom : nvcontainer.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 31.88 MB
+--------------------------
+PID : 24176
+Nom : SpotifyLauncher.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 39.05 MB
+--------------------------
+PID : 24212
+Nom : msedge.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 573.85 MB
+--------------------------
+PID : 24344
+Nom : SearchProtocolHost.exe
+Utilisateur : None
+Mémoire : 21.26 MB
+--------------------------
+PID : 24432
+Nom : smartscreen.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 13.11 MB
+--------------------------
+PID : 24716
+Nom : CrossDeviceResume.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 48.39 MB
+--------------------------
+PID : 24848
+Nom : svchost.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 33.62 MB
+--------------------------
+PID : 24928
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 125.3 MB
+--------------------------
+PID : 24988
+Nom : WindowsTerminal.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 100.09 MB
+--------------------------
+PID : 25128
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 75.87 MB
+--------------------------
+PID : 25148
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 215.81 MB
+--------------------------
+PID : 25176
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 46.68 MB
+--------------------------
+PID : 26144
+Nom : svchost.exe
+Utilisateur : None
+Mémoire : 7.12 MB
+--------------------------
+PID : 26604
+Nom : opera.exe
+Utilisateur : DESKTOP-HRTSGUA\Utilisateur
+Mémoire : 71.48 MB
+--------------------------
